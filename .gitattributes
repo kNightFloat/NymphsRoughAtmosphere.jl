@@ -1,0 +1,4 @@
+# .gitattributes file
+
+# binary files
+*.png binary
